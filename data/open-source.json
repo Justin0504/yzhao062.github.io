@@ -8,7 +8,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10120,
+    "stars": 10122,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -65,7 +65,7 @@
     "docs_url": "https://usc-fortis.github.io/AD-AGENT/",
     "paper_url": "https://arxiv.org/abs/2505.12594",
     "demo_url": "",
-    "stars": 104,
+    "stars": 105,
     "tags": [
       "LLM Agents",
       "Anomaly Detection",
@@ -157,7 +157,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 9469,
+    "stars": 9470,
     "tags": [
       "Awesome List",
       "Anomaly Detection",
@@ -212,7 +212,7 @@
     "docs_url": "https://docs.pygod.org",
     "paper_url": "http://jmlr.org/papers/v25/23-0963.html",
     "demo_url": "",
-    "stars": 1502,
+    "stars": 1503,
     "tags": [
       "Graph Anomaly Detection",
       "PyTorch Geometric",
@@ -230,7 +230,7 @@
     "docs_url": "http://tods-doc.github.io",
     "paper_url": "https://arxiv.org/abs/2009.09822",
     "demo_url": "",
-    "stars": 1664,
+    "stars": 1665,
     "tags": [
       "Time Series",
       "Anomaly Detection",
@@ -267,7 +267,7 @@
     "docs_url": "",
     "paper_url": "https://arxiv.org/abs/2412.11142",
     "demo_url": "",
-    "stars": 44,
+    "stars": 45,
     "tags": [
       "LLM",
       "Anomaly Detection",
@@ -285,7 +285,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 117,
+    "stars": 118,
     "tags": [
       "Agent Tools",
       "Skill Library",
@@ -303,7 +303,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/agent-audit.html",
     "paper_url": "https://arxiv.org/abs/2603.22853",
     "demo_url": "https://pypi.org/project/agent-audit/",
-    "stars": 253,
+    "stars": 254,
     "tags": [
       "AI Agent Security",
       "Security Audit",
@@ -379,7 +379,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/agent-style.html",
     "paper_url": "",
     "demo_url": "https://pypi.org/project/agent-style/",
-    "stars": 755,
+    "stars": 761,
     "tags": [
       "AI Agents",
       "Agent Configuration",
