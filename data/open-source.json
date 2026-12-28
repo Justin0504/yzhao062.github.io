@@ -8,7 +8,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10139,
+    "stars": 10146,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -27,7 +27,7 @@
     "docs_url": "https://auditable-ai.readthedocs.io/",
     "paper_url": "https://arxiv.org/abs/2606.22741",
     "demo_url": "https://pypi.org/project/auditable/",
-    "stars": 31,
+    "stars": 32,
     "tags": [
       "Agent Auditability",
       "Decision Replay",
@@ -46,7 +46,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 169,
+    "stars": 174,
     "tags": [
       "Agent Auditability",
       "Agent Reliability",
@@ -54,7 +54,7 @@
       "Resources",
       "Benchmarks"
     ],
-    "last_updated_at": "2026-12-19T22:40:51Z"
+    "last_updated_at": "2026-12-26T19:31:19Z"
   },
   {
     "name": "AD-AGENT",
@@ -83,7 +83,7 @@
     "docs_url": "https://trustllmbenchmark.github.io/TrustLLM-Website/",
     "paper_url": "https://openreview.net/forum?id=bWUU0LwwMp",
     "demo_url": "",
-    "stars": 638,
+    "stars": 641,
     "tags": [
       "Trustworthy AI",
       "LLM Evaluation",
@@ -157,7 +157,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 9474,
+    "stars": 9477,
     "tags": [
       "Awesome List",
       "Anomaly Detection",
@@ -165,7 +165,7 @@
       "Benchmarks",
       "Tutorials"
     ],
-    "last_updated_at": "2026-03-02T04:42:20Z"
+    "last_updated_at": "2026-12-26T06:42:52Z"
   },
   {
     "name": "CS-Paper-Checklist",
@@ -194,7 +194,7 @@
     "docs_url": "https://suod.readthedocs.io",
     "paper_url": "https://proceedings.mlsys.org/paper_files/paper/2021/hash/da9d70f7f98f0f660f24f6f3d9e7b0f1-Abstract.html",
     "demo_url": "",
-    "stars": 396,
+    "stars": 397,
     "tags": [
       "Anomaly Detection",
       "Acceleration",
@@ -248,7 +248,7 @@
     "docs_url": "https://tdcommons.ai",
     "paper_url": "https://proceedings.neurips.cc/paper/2021/hash/6a8d3b0f5987e0f6d3d2f5f65f02e3cc-Abstract.html",
     "demo_url": "",
-    "stars": 1311,
+    "stars": 1312,
     "tags": [
       "Therapeutics",
       "Benchmark",
@@ -322,7 +322,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/aegis.html",
     "paper_url": "https://arxiv.org/abs/2603.12621",
     "demo_url": "https://github.com/Justin0504/Aegis/blob/main/docs/images/readme_demo1.gif",
-    "stars": 500,
+    "stars": 499,
     "tags": [
       "AI Agent Security",
       "Policy Enforcement",
@@ -341,7 +341,7 @@
     "docs_url": "https://pycombo.readthedocs.io",
     "paper_url": "https://aaai.org/papers/13648-combining-machine-learning-models-using-combo-library/",
     "demo_url": "",
-    "stars": 659,
+    "stars": 660,
     "tags": [
       "Ensemble Learning",
       "Model Combination",
@@ -359,7 +359,7 @@
     "docs_url": "https://anywhere-agents.readthedocs.io",
     "paper_url": "",
     "demo_url": "",
-    "stars": 287,
+    "stars": 311,
     "tags": [
       "Claude Code",
       "Codex",
@@ -368,7 +368,7 @@
       "Configuration",
       "MCP"
     ],
-    "last_updated_at": "2026-12-23T03:11:35Z"
+    "last_updated_at": "2026-12-25T19:29:40Z"
   },
   {
     "name": "agent-style",
@@ -379,7 +379,7 @@
     "docs_url": "https://viterbi-web.usc.edu/~yzhao010/agent-style.html",
     "paper_url": "",
     "demo_url": "https://pypi.org/project/agent-style/",
-    "stars": 766,
+    "stars": 770,
     "tags": [
       "AI Agents",
       "Agent Configuration",
