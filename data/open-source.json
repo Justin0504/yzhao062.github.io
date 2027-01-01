@@ -8,7 +8,7 @@
     "docs_url": "https://pyod.readthedocs.io",
     "paper_url": "https://arxiv.org/abs/2412.12154",
     "demo_url": "",
-    "stars": 10147,
+    "stars": 10148,
     "tags": [
       "Anomaly Detection",
       "Outlier Detection",
@@ -16,7 +16,7 @@
       "Machine Learning",
       "PyTorch"
     ],
-    "last_updated_at": "2026-12-19T05:33:18Z"
+    "last_updated_at": "2027-01-01T08:04:52Z"
   },
   {
     "name": "auditable",
@@ -46,7 +46,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 174,
+    "stars": 173,
     "tags": [
       "Agent Auditability",
       "Agent Reliability",
@@ -54,7 +54,7 @@
       "Resources",
       "Benchmarks"
     ],
-    "last_updated_at": "2026-12-26T19:31:19Z"
+    "last_updated_at": "2026-12-31T01:47:13Z"
   },
   {
     "name": "AD-AGENT",
@@ -157,7 +157,7 @@
     "docs_url": "",
     "paper_url": "",
     "demo_url": "",
-    "stars": 9479,
+    "stars": 9482,
     "tags": [
       "Awesome List",
       "Anomaly Detection",
@@ -230,7 +230,7 @@
     "docs_url": "http://tods-doc.github.io",
     "paper_url": "https://arxiv.org/abs/2009.09822",
     "demo_url": "",
-    "stars": 1665,
+    "stars": 1664,
     "tags": [
       "Time Series",
       "Anomaly Detection",
@@ -359,7 +359,7 @@
     "docs_url": "https://anywhere-agents.readthedocs.io",
     "paper_url": "",
     "demo_url": "",
-    "stars": 313,
+    "stars": 314,
     "tags": [
       "Claude Code",
       "Codex",
@@ -368,7 +368,7 @@
       "Configuration",
       "MCP"
     ],
-    "last_updated_at": "2026-12-25T19:29:40Z"
+    "last_updated_at": "2027-01-01T07:37:28Z"
   },
   {
     "name": "agent-style",
